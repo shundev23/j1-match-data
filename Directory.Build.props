@@ -1,0 +1,28 @@
+<Project>
+  <!-- すべてのプロジェクトに共通の設定。個別の csproj には、そのプロジェクトだけの設定を書く。設定は verdy-forecast と同じ。 -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- 警告はエラーとして扱う（完了の定義: 警告0件） -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+    <!-- 不要な using（IDE0005）をビルドで検出するために必要。XML コメントがない警告（CS1591）は出さない -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <!-- verdy-forecast と違うのはここだけ。このリポジトリは git の SHA-256 のハッシュを使うが、.NET SDK の SourceLink は
+         SHA-1 の40文字のハッシュしか受け付けず、ビルドが止まる。SourceLink は公開したパッケージのデバッグに使う機能で、
+         このアプリには要らないので切る -->
+    <EnableSourceLink>false</EnableSourceLink>
+
+    <!-- サプライチェーン対策: ロックファイルと、推移的な依存も含めた脆弱性のチェック -->
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <NuGetAuditLevel>low</NuGetAuditLevel>
+  </PropertyGroup>
+</Project>

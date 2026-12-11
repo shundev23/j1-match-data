@@ -1,0 +1,38 @@
+# このリポジトリは公開リポジトリ。入れた試合のデータ、取り込んだファイル、書き出したファイル、秘密情報はコミットしない。
+
+# ===== .NET =====
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.rsuser
+TestResults/
+*.trx
+*.coverage
+*.cobertura.xml
+StrykerOutput/
+
+# ===== 試合のデータ（自分の PC だけ） =====
+# 過去のシーズンの取り込み（S7）に使うファイルと、全データの書き出し（S9 の6）
+*.csv
+*.xlsx
+*.xls
+data/
+exports/
+# テストに使う作り物のファイルだけはコミットする（本物のデータを入れない）
+!tests/**/*.csv
+
+# ===== 秘密情報（ローカルは dotnet user-secrets を使う。ファイルに書かない） =====
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+
+# ===== ユーザーごとのファイル =====
+.claude/settings.local.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
