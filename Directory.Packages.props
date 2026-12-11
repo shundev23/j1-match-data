@@ -1,0 +1,14 @@
+<Project>
+  <!--
+    パッケージのバージョンを一か所で管理する（セントラルパッケージ管理）。
+    各 csproj の PackageReference にはバージョンを書かず、ここに PackageVersion を足す。
+    パッケージを足すときは、開発用のスキル（1-2 で作る）の「パッケージを足すとき」のチェックリスト（ライセンス、脆弱性、本当に必要か）を確認する。
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <!-- 推移的な依存に脆弱性が見つかったとき、ここでバージョンを上げて固定できるようにする -->
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+
+  <!-- パッケージは、使うステップで足す。テストのパッケージは 1-3 で足す（MTP では、テストが0件だと失敗扱いになるため） -->
+</Project>

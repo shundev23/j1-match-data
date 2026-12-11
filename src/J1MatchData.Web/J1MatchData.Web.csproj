@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\J1MatchData.Domain\J1MatchData.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

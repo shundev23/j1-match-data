@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/J1MatchData.Domain/J1MatchData.Domain.csproj" />
+    <Project Path="src/J1MatchData.Web/J1MatchData.Web.csproj" />
+  </Folder>
+</Solution>
