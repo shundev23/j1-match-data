@@ -156,7 +156,7 @@
 | No | 担当 | やること |
 |---|---|---|
 | 1-1 | Claude Code | ソリューション、`Directory.Build.props`（警告をエラーとして扱う）、セントラルパッケージ管理とロックファイル、`nuget.config`、`.gitignore`、`.editorconfig`。設定は verdy-forecast と同じにする |
-| 1-2 | Claude Code | Claude Code の権限ルール（`.claude/settings.json`）と、開発用のスキル。verdy-forecast のスキルから、このプロジェクトに要るものだけを写す |
+| 1-2 | Claude Code | Claude Code の権限ルール（`.claude/settings.json`）と、開発用のスキル。verdy-forecast のスキルから、このプロジェクトに要るものだけを写す。権限ルール（verdy-forecast と同じもの）と短い `CLAUDE.md` は、このリポジトリで最初の会話を始める前に禁止ルールを効かせるため、2026-12-11 に 1-1 より先に入れた。1-2 では開発用のスキルを作る |
 | 1-3 | Claude Code | テストの土台（xUnit v3、Shouldly、ArchUnitNET、Testcontainers の SQL Server） |
 | 1-4 | Claude Code | CI（S5）。ビルド、全テスト、NuGetAudit |
 | 1-5 | 自分 | main のルールセットと CodeQL を設定する |
